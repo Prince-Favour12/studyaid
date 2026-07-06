@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyAid - PDF to study kit</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <a href="/" class="logo">
+      <img src="/assets/logo-mark.png" alt="StudyAid logo" class="logo-image" /><span>StudyAid</span>
+    </a>
+    <div class="nav-actions">
+      <a href="/dashboard" class="nav-link">Dashboard</a>
+      <a href="/login" class="btn btn-primary">Start</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Course intelligence for serious study</p>
+        <h1>Turn dense PDFs into a focused study kit.</h1>
+        <p class="hero-lede">
+          Upload lecture notes, readings, or handouts. StudyAid extracts the text,
+          identifies the core ideas, and creates flashcards, quiz questions,
+          discussion prompts, resource searches, and a short study plan.
+        </p>
+        <div class="hero-actions">
+          <a href="/upload" class="btn btn-primary">Analyze a PDF</a>
+          <a href="/dashboard" class="btn btn-outline">View workspace</a>
+        </div>
+      </div>
+
+      <div class="product-preview" aria-label="Study kit preview">
+        <div class="preview-toolbar">
+          <span>Study kit</span>
+          <strong>Ready</strong>
+        </div>
+        <div class="preview-summary">
+          <span class="preview-label">Summary</span>
+          <p>Operating systems coordinate memory, process scheduling, storage, and user programs through controlled abstractions.</p>
+        </div>
+        <div class="preview-grid">
+          <div>
+            <span>Flashcards</span>
+            <strong>8</strong>
+          </div>
+          <div>
+            <span>Quiz</span>
+            <strong>6</strong>
+          </div>
+          <div>
+            <span>Plan</span>
+            <strong>4</strong>
+          </div>
+        </div>
+        <div class="preview-card">
+          <span>Exam-style question</span>
+          <p>Why does virtual memory improve program isolation and system stability?</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow-section">
+      <div class="section-heading">
+        <p class="eyebrow">What it creates</p>
+        <h2>A complete revision layer from one upload.</h2>
+      </div>
+      <div class="workflow-grid">
+        <article>
+          <span class="step-number">01</span>
+          <h3>Extract</h3>
+          <p>Reads PDF text with a Python extractor and keeps the study kit grounded in the actual document.</p>
+        </article>
+        <article>
+          <span class="step-number">02</span>
+          <h3>Structure</h3>
+          <p>Turns long material into summaries, key ideas, flashcards, quiz questions, and lecturer prompts.</p>
+        </article>
+        <article>
+          <span class="step-number">03</span>
+          <h3>Review</h3>
+          <p>Gives you a focused plan and targeted resource searches so revision starts immediately.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    StudyAid, built for academic review workflows.
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

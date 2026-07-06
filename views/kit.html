@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saved Kit - StudyAid</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a href="/" class="logo">
+        <img src="/assets/logo-mark.png" alt="StudyAid logo" class="logo-image" /><span>StudyAid</span>
+      </a>
+      <nav class="sidebar-nav">
+        <a href="/dashboard">Dashboard</a>
+        <a href="/upload">Analyze PDF</a>
+      </nav>
+      <div class="kit-sidebar">
+        <span>Saved kits</span>
+        <div data-kit-list></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">Saved kit</p>
+          <h1 id="kit-title">Loading kit...</h1>
+          <p id="kit-subtitle">Choose what you want to review.</p>
+        </div>
+      </header>
+
+      <section class="panel kit-choice-panel">
+        <div class="kit-choice-tabs" role="tablist" aria-label="Study tool selector">
+          <button type="button" class="active" data-kit-tool="flashcards">Flashcards</button>
+          <button type="button" data-kit-tool="quiz">Quiz Builder</button>
+          <button type="button" data-kit-tool="plan">Study Plan</button>
+        </div>
+
+        <article class="kit-tool-preview" id="kit-tool-preview">
+          <span id="kit-tool-kicker">Flashcards</span>
+          <h2 id="kit-tool-title">Review cards</h2>
+          <p id="kit-tool-copy">Open a focused review experience for this course.</p>
+          <a href="#" class="btn btn-primary" id="kit-tool-link">Open tool</a>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Builder - StudyAid</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a href="/" class="logo">
+        <img src="/assets/logo-mark.png" alt="StudyAid logo" class="logo-image" /><span>StudyAid</span>
+      </a>
+      <nav class="sidebar-nav">
+        <a href="/dashboard">Dashboard</a>
+        <a href="/upload">Analyze PDF</a>
+      </nav>
+      <div class="kit-sidebar">
+        <span>Saved kits</span>
+        <div data-kit-list></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">Quiz builder</p>
+          <h1 id="quiz-title">Loading quiz...</h1>
+          <p id="quiz-subtitle">Practice the generated questions for this course.</p>
+        </div>
+        <a href="#" class="btn btn-outline" id="quiz-flashcards-link">Flashcards</a>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Question bank</p>
+            <h2>Generated questions</h2>
+          </div>
+          <span class="badge" id="quiz-count">0 questions</span>
+        </div>
+        <div id="quiz-builder-list" class="quiz-builder-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

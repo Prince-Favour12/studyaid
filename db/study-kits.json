@@ -1,0 +1,529 @@
+[
+  {
+    "id": 1783286210537,
+    "courseTitle": "Library ",
+    "courseCode": "GST 122",
+    "documentType": "courseOutline",
+    "description": "Exam",
+    "fileName": "GST 112 Course outline.pdf",
+    "flashcardsCount": 10,
+    "questionsCount": 33,
+    "resourcesCount": 18,
+    "uploadedAt": "Jul 5, 2026",
+    "summary": "The GST 122 course on Library explores the rich tapestry of Nigerian culture, history, and socio-political dynamics. Students will engage with various themes including the evolution of the Nigerian state, the impact of colonialism, and contemporary challenges facing the nation. The course is structured into weekly topics that combine theoretical insights with practical fieldwork. Students can expect assessments to gauge their understanding and application of the material, culminating in examinations. The course emphasizes critical thinking and the importance of cultural awareness in a diverse society.",
+    "confidence": "The weekly outline was clear and well-structured, providing a comprehensive overview of the course content.",
+    "studyAid": {
+      "documentType": "courseOutline",
+      "summary": "The GST 122 course on Library explores the rich tapestry of Nigerian culture, history, and socio-political dynamics. Students will engage with various themes including the evolution of the Nigerian state, the impact of colonialism, and contemporary challenges facing the nation. The course is structured into weekly topics that combine theoretical insights with practical fieldwork. Students can expect assessments to gauge their understanding and application of the material, culminating in examinations. The course emphasizes critical thinking and the importance of cultural awareness in a diverse society.",
+      "keyIdeas": [
+        "Nigerian ethnic diversity",
+        "Colonial history and its impact",
+        "Nation-building challenges",
+        "Trade and economics",
+        "Law and social justice",
+        "Current socio-political developments"
+      ],
+      "outlineWeeks": [
+        {
+          "week": "Week 1",
+          "title": "Introduction to Nigerian Peoples and Culture",
+          "type": "teaching",
+          "summary": "This week introduces the concept of culture and society, focusing on the rich ethnic diversity of Nigeria. Students will explore cultural similarities and differences among various ethnic groups, setting the foundation for understanding Nigeria's complex societal fabric.",
+          "questions": [
+            {
+              "question": "What is the definition of culture?",
+              "answer": "Culture is the social behavior and norms found in human societies.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Name three major ethnic groups in Nigeria.",
+              "answer": "Yoruba, Hausa/Fulani, Igbo.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "How do cultural similarities impact social cohesion?",
+              "answer": "Cultural similarities can foster understanding and unity among different groups.",
+              "difficulty": "Medium"
+            }
+          ],
+          "resources": [
+            {
+              "type": "Search",
+              "title": "Nigerian ethnic groups",
+              "link": "https://www.google.com/search?q=Nigerian+ethnic+groups"
+            },
+            {
+              "type": "Search",
+              "title": "Understanding Nigerian culture",
+              "link": "https://www.google.com/search?q=Understanding+Nigerian+culture"
+            }
+          ]
+        },
+        {
+          "week": "Week 2",
+          "title": "Nigerian History, Culture, and Art up to 1800",
+          "type": "teaching",
+          "summary": "This week covers the major ethnic groups in Nigeria, including Yoruba, Hausa/Fulani, and Igbo, along with a survey of minority groups such as Tiv, Idoma, Ijaw, and Kanuri. Students will learn about the historical context of these groups and their contributions to Nigeria's cultural heritage.",
+          "questions": [
+            {
+              "question": "What are the three major ethnic groups discussed?",
+              "answer": "Yoruba, Hausa/Fulani, Igbo.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Name two minority groups in Nigeria.",
+              "answer": "Tiv, Idoma, Ijaw, Kanuri.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "How has art influenced Nigerian culture?",
+              "answer": "Art reflects cultural values and historical narratives, shaping identity.",
+              "difficulty": "Medium"
+            }
+          ],
+          "resources": [
+            {
+              "type": "Search",
+              "title": "History of Yoruba culture",
+              "link": "https://www.google.com/search?q=History+of+Yoruba+culture"
+            },
+            {
+              "type": "Search",
+              "title": "Nigerian art history",
+              "link": "https://www.google.com/search?q=Nigerian+art+history"
+            }
+          ]
+        },
+        {
+          "week": "Week 3",
+          "title": "Evolution of the Nigerian State / Nigeria Under Colonial Rule",
+          "type": "teaching",
+          "summary": "This week examines the advent of colonial rule in Nigeria, focusing on British interests and the fall of local empires. Key topics include the activities of European powers, the British conquest, the 1914 Amalgamation of Nigeria, and the development of political institutions leading to the nationalist movement.",
+          "questions": [
+            {
+              "question": "What were the main interests of the British in Nigeria?",
+              "answer": "Economic and religious interests.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "What significant event occurred in 1914?",
+              "answer": "The Amalgamation of Nigeria.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "What was the impact of colonial administration on Nigeria?",
+              "answer": "It altered traditional governance structures and introduced new political dynamics.",
+              "difficulty": "Hard"
+            }
+          ],
+          "resources": [
+            {
+              "type": "Search",
+              "title": "Colonial history of Nigeria",
+              "link": "https://www.google.com/search?q=Colonial+history+of+Nigeria"
+            },
+            {
+              "type": "Search",
+              "title": "Nigerian nationalist movement",
+              "link": "https://www.google.com/search?q=Nigerian+nationalist+movement"
+            }
+          ]
+        },
+        {
+          "week": "Week 4",
+          "title": "Nigeria and the Challenges of Nation-Building",
+          "type": "teaching",
+          "summary": "This week addresses the challenges Nigeria faced post-independence, including military interventions in politics, the causes and consequences of coups, and the Nigerian Civil War. It also discusses post-war reconciliation efforts and the quest for national unity.",
+          "questions": [
+            {
+              "question": "What were the main causes of military coups in Nigeria?",
+              "answer": "Political instability and corruption.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "What was the Nigerian Civil War about?",
+              "answer": "It was primarily about ethnic tensions and the quest for independence by the Biafran region.",
+              "difficulty": "Hard"
+            },
+            {
+              "question": "How did Nigeria attempt to reconcile after the Civil War?",
+              "answer": "Through policies aimed at promoting unity and rebuilding the nation.",
+              "difficulty": "Medium"
+            }
+          ],
+          "resources": [
+            {
+              "type": "Search",
+              "title": "Nigerian Civil War overview",
+              "link": "https://www.google.com/search?q=Nigerian+Civil+War+overview"
+            },
+            {
+              "type": "Search",
+              "title": "Post-war Nigeria",
+              "link": "https://www.google.com/search?q=Post-war+Nigeria"
+            }
+          ]
+        },
+        {
+          "week": "Week 5",
+          "title": "Trade and Economics of Self-Reliance",
+          "type": "teaching",
+          "summary": "This week focuses on the economic landscape of Nigeria, emphasizing the importance of self-reliance in trade. Students will explore various economic policies and their implications for national development.",
+          "questions": [
+            {
+              "question": "What is self-reliance in the context of Nigeria's economy?",
+              "answer": "The ability to sustain economic growth through local resources and industries.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "Name one major trade partner of Nigeria.",
+              "answer": "China or the United States.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "How can trade policies impact national development?",
+              "answer": "They can enhance economic growth and improve living standards.",
+              "difficulty": "Medium"
+            }
+          ],
+          "resources": [
+            {
+              "type": "Search",
+              "title": "Nigeria's trade policies",
+              "link": "https://www.google.com/search?q=Nigeria's+trade+policies"
+            },
+            {
+              "type": "Search",
+              "title": "Economic self-reliance in Nigeria",
+              "link": "https://www.google.com/search?q=Economic+self-reliance+in+Nigeria"
+            }
+          ]
+        },
+        {
+          "week": "Week 6",
+          "title": "Law, Social Justice, and National Development",
+          "type": "teaching",
+          "summary": "This week examines the interplay between law, social justice, and national development in Nigeria. Students will learn about the legal frameworks that support social equity and the challenges faced in implementing justice.",
+          "questions": [
+            {
+              "question": "What role does law play in social justice?",
+              "answer": "It provides a framework for protecting rights and ensuring fairness.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "Name a key challenge to social justice in Nigeria.",
+              "answer": "Corruption or inadequate legal enforcement.",
+              "difficulty": "Hard"
+            },
+            {
+              "question": "How can national development be hindered by social injustice?",
+              "answer": "It can lead to social unrest and hinder economic progress.",
+              "difficulty": "Medium"
+            }
+          ],
+          "resources": [
+            {
+              "type": "Search",
+              "title": "Law and social justice in Nigeria",
+              "link": "https://www.google.com/search?q=Law+and+social+justice+in+Nigeria"
+            },
+            {
+              "type": "Search",
+              "title": "National development challenges in Nigeria",
+              "link": "https://www.google.com/search?q=National+development+challenges+in+Nigeria"
+            }
+          ]
+        },
+        {
+          "week": "Week 7",
+          "title": "Norms, Values, and Citizenship",
+          "type": "teaching",
+          "summary": "This week focuses on the norms and values that shape Nigerian citizenship. Students will explore how cultural values influence civic responsibilities and the role of citizens in nation-building.",
+          "questions": [
+            {
+              "question": "What are civic responsibilities?",
+              "answer": "Duties of citizens to participate in governance and community service.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "How do cultural values affect citizenship?",
+              "answer": "They shape perceptions of rights and responsibilities within the community.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "What is the importance of citizenship in nation-building?",
+              "answer": "It fosters engagement and accountability among citizens.",
+              "difficulty": "Medium"
+            }
+          ],
+          "resources": [
+            {
+              "type": "Search",
+              "title": "Nigerian citizenship norms",
+              "link": "https://www.google.com/search?q=Nigerian+citizenship+norms"
+            },
+            {
+              "type": "Search",
+              "title": "Civic responsibilities in Nigeria",
+              "link": "https://www.google.com/search?q=Civic+responsibilities+in+Nigeria"
+            }
+          ]
+        },
+        {
+          "week": "Week 8",
+          "title": "Social Vices and Re-orientation in Nigeria",
+          "type": "teaching",
+          "summary": "This week addresses the social vices prevalent in Nigeria and the need for re-orientation towards positive values. Students will discuss strategies for combating these vices and promoting a culture of integrity.",
+          "questions": [
+            {
+              "question": "What are some common social vices in Nigeria?",
+              "answer": "Corruption, drug abuse, and human trafficking.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "How can re-orientation help combat social vices?",
+              "answer": "By promoting positive values and ethical behavior.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "What role does education play in re-orientation?",
+              "answer": "It raises awareness and fosters critical thinking among citizens.",
+              "difficulty": "Medium"
+            }
+          ],
+          "resources": [
+            {
+              "type": "Search",
+              "title": "Social vices in Nigeria",
+              "link": "https://www.google.com/search?q=Social+vices+in+Nigeria"
+            },
+            {
+              "type": "Search",
+              "title": "Combating corruption in Nigeria",
+              "link": "https://www.google.com/search?q=Combating+corruption+in+Nigeria"
+            }
+          ]
+        },
+        {
+          "week": "Week 9",
+          "title": "Current Socio-Political and Cultural Developments",
+          "type": "teaching",
+          "summary": "This week focuses on the latest socio-political and cultural developments in Nigeria. Students will analyze current events and their implications for national identity and unity.",
+          "questions": [
+            {
+              "question": "What are some recent socio-political issues in Nigeria?",
+              "answer": "Insecurity, economic challenges, and political unrest.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "How do cultural developments influence national identity?",
+              "answer": "They shape perceptions of belonging and community values.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "What is the significance of analyzing current events?",
+              "answer": "It helps understand the dynamics of change and continuity in society.",
+              "difficulty": "Medium"
+            }
+          ],
+          "resources": [
+            {
+              "type": "Search",
+              "title": "Current events in Nigeria",
+              "link": "https://www.google.com/search?q=Current+events+in+Nigeria"
+            },
+            {
+              "type": "Search",
+              "title": "Nigerian socio-political analysis",
+              "link": "https://www.google.com/search?q=Nigerian+socio-political+analysis"
+            }
+          ]
+        },
+        {
+          "week": "Week 10",
+          "title": "Fieldwork and Practical Component",
+          "type": "teaching",
+          "summary": "This week involves fieldwork where students will engage with communities to apply their learning in real-world contexts. This practical component is designed to enhance understanding of theoretical concepts through direct experience.",
+          "questions": [],
+          "resources": []
+        },
+        {
+          "week": "Week 11",
+          "title": "Assessment",
+          "type": "test",
+          "summary": "",
+          "questions": [
+            {
+              "question": "What is the definition of culture?",
+              "answer": "Culture is the social behavior and norms found in human societies.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Name three major ethnic groups in Nigeria.",
+              "answer": "Yoruba, Hausa/Fulani, Igbo.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What were the main interests of the British in Nigeria?",
+              "answer": "Economic and religious interests.",
+              "difficulty": "Medium"
+            }
+          ]
+        },
+        {
+          "week": "Week 12",
+          "title": "Examinations",
+          "type": "exam",
+          "summary": "",
+          "questions": [
+            {
+              "question": "What are some common social vices in Nigeria?",
+              "answer": "Corruption, drug abuse, and human trafficking.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "What is self-reliance in the context of Nigeria's economy?",
+              "answer": "The ability to sustain economic growth through local resources and industries.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "What is the significance of analyzing current events?",
+              "answer": "It helps understand the dynamics of change and continuity in society.",
+              "difficulty": "Medium"
+            }
+          ]
+        }
+      ],
+      "quizQuestions": [
+        {
+          "question": "What is the definition of culture?",
+          "answer": "Culture is the social behavior and norms found in human societies.",
+          "difficulty": "Easy",
+          "week": "Week 1"
+        },
+        {
+          "question": "Name three major ethnic groups in Nigeria.",
+          "answer": "Yoruba, Hausa/Fulani, Igbo.",
+          "difficulty": "Easy",
+          "week": "Week 1"
+        },
+        {
+          "question": "What were the main interests of the British in Nigeria?",
+          "answer": "Economic and religious interests.",
+          "difficulty": "Medium",
+          "week": "Week 3"
+        },
+        {
+          "question": "What significant event occurred in 1914?",
+          "answer": "The Amalgamation of Nigeria.",
+          "difficulty": "Medium",
+          "week": "Week 3"
+        },
+        {
+          "question": "What were the main causes of military coups in Nigeria?",
+          "answer": "Political instability and corruption.",
+          "difficulty": "Medium",
+          "week": "Week 4"
+        },
+        {
+          "question": "What is self-reliance in the context of Nigeria's economy?",
+          "answer": "The ability to sustain economic growth through local resources and industries.",
+          "difficulty": "Medium",
+          "week": "Week 5"
+        },
+        {
+          "question": "What role does law play in social justice?",
+          "answer": "It provides a framework for protecting rights and ensuring fairness.",
+          "difficulty": "Medium",
+          "week": "Week 6"
+        },
+        {
+          "question": "What are some common social vices in Nigeria?",
+          "answer": "Corruption, drug abuse, and human trafficking.",
+          "difficulty": "Medium",
+          "week": "Week 8"
+        },
+        {
+          "question": "What are some recent socio-political issues in Nigeria?",
+          "answer": "Insecurity, economic challenges, and political unrest.",
+          "difficulty": "Medium",
+          "week": "Week 9"
+        },
+        {
+          "question": "What is the significance of analyzing current events?",
+          "answer": "It helps understand the dynamics of change and continuity in society.",
+          "difficulty": "Medium",
+          "week": "Week 9"
+        }
+      ],
+      "studyPlan": [
+        {
+          "day": "Day 1",
+          "focus": "Introduction to Nigerian culture and society",
+          "duration": "2 hours",
+          "source": "Week 1"
+        },
+        {
+          "day": "Day 2",
+          "focus": "Major ethnic groups and their contributions",
+          "duration": "2 hours",
+          "source": "Week 2"
+        },
+        {
+          "day": "Day 3",
+          "focus": "Colonial history and its impact",
+          "duration": "2 hours",
+          "source": "Week 3"
+        },
+        {
+          "day": "Day 4",
+          "focus": "Post-independence challenges",
+          "duration": "2 hours",
+          "source": "Week 4"
+        },
+        {
+          "day": "Day 5",
+          "focus": "Trade and economics of self-reliance",
+          "duration": "2 hours",
+          "source": "Week 5"
+        },
+        {
+          "day": "Day 6",
+          "focus": "Law and social justice",
+          "duration": "2 hours",
+          "source": "Week 6"
+        },
+        {
+          "day": "Day 7",
+          "focus": "Norms, values, and citizenship",
+          "duration": "2 hours",
+          "source": "Week 7"
+        },
+        {
+          "day": "Day 8",
+          "focus": "Social vices and re-orientation",
+          "duration": "2 hours",
+          "source": "Week 8"
+        },
+        {
+          "day": "Day 9",
+          "focus": "Current socio-political developments",
+          "duration": "2 hours",
+          "source": "Week 9"
+        },
+        {
+          "day": "Day 10",
+          "focus": "Fieldwork preparation",
+          "duration": "2 hours",
+          "source": "Week 10"
+        }
+      ],
+      "confidence": "The weekly outline was clear and well-structured, providing a comprehensive overview of the course content.",
+      "sourceStats": {
+        "charactersExtracted": 1481,
+        "charactersAnalyzed": 1481,
+        "extractor": "pdfplumber"
+      }
+    }
+  }
+]

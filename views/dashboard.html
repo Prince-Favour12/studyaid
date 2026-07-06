@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workspace - StudyAid</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a href="/" class="logo">
+        <img src="/assets/logo-mark.png" alt="StudyAid logo" class="logo-image" /><span>StudyAid</span>
+      </a>
+
+      <nav class="sidebar-nav">
+        <a href="/dashboard" class="active">Dashboard</a>
+        <a href="/upload">Analyze PDF</a>
+        <a href="/upload">Flashcards</a>
+        <a href="/upload">Quiz Builder</a>
+        <a href="/upload">Study Plan</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Current workspace</span>
+        <strong>Course review</strong>
+      </div>
+      <div class="kit-sidebar">
+        <span>Saved kits</span>
+        <div data-kit-list></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">Dashboard</p>
+          <h1>Your study workspace</h1>
+          <p>Recent PDF analyses and the study assets generated from them.</p>
+        </div>
+        <a href="/upload" class="btn btn-primary">Analyze PDF</a>
+      </header>
+
+      <section class="stats-grid" id="stats-grid">
+        <article class="stat-card">
+          <span class="stat-kicker">Materials</span>
+          <strong id="stat-materials">0</strong>
+          <p>PDFs processed</p>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-kicker">Flashcards</span>
+          <strong id="stat-flashcards">0</strong>
+          <p>Recall prompts created</p>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-kicker">Questions</span>
+          <strong id="stat-questions">0</strong>
+          <p>Exam-style checks</p>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-kicker">Resources</span>
+          <strong id="stat-resources">0</strong>
+          <p>Targeted searches</p>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Library</p>
+            <h2>Recent study kits</h2>
+          </div>
+          <a href="/upload" class="btn btn-outline btn-sm">New analysis</a>
+        </div>
+        <div id="recent-uploads-list">
+          <div class="empty-state">
+            <span>Loading materials...</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

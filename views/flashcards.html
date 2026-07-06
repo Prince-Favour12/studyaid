@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flashcards - StudyAid</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="deck-body">
+  <main class="deck-page" id="flashcard-deck-page">
+    <header class="deck-topbar">
+      <a href="/upload" class="logo deck-logo">
+        <img src="/assets/logo-mark.png" alt="StudyAid logo" class="logo-image" /><span>StudyAid</span>
+      </a>
+      <div class="deck-meta">
+        <span id="deck-section">Review</span>
+        <strong id="deck-counter">0 / 0</strong>
+      </div>
+    </header>
+
+    <section class="deck-stage" id="deck-stage">
+      <div class="deck-progress">
+        <span id="deck-progress-bar"></span>
+      </div>
+      <div class="week-toggle" id="week-toggle"></div>
+
+      <article class="presentation-card" id="presentation-card">
+        <p class="eyebrow" id="deck-course">Loading deck</p>
+        <h1 id="deck-question">Preparing flashcards...</h1>
+        <p id="deck-answer"></p>
+      </article>
+
+      <div class="deck-controls">
+        <button class="btn btn-outline" id="prev-card-btn" type="button">Previous</button>
+        <button class="btn btn-primary" id="next-card-btn" type="button">Next card</button>
+      </div>
+
+      <p class="deck-hint">Click anywhere on the stage or wait 30 seconds to move forward.</p>
+    </section>
+  </main>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
